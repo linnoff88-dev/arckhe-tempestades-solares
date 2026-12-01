@@ -2,7 +2,7 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Tormentas solares](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Tormentas solares](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-tempestades-solares/guia/es/)
 
 ## Qué es
 
@@ -10,7 +10,7 @@ Videos educativos independientes de Nei sobre los fenómenos solares y sus efect
 
 ## Ver y descargar
 
-- [Página con los videos y las explicaciones](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+- [Página con los videos y las explicaciones](https://linnoff88-dev.github.io/arckhe-tempestades-solares/guia/es/)
 - [MP4 Full HD, subtítulos SRT y portadas](https://github.com/linnoff88-dev/arckhe-tempestades-solares/releases/tag/videos-v1.1.0)
 - [Manifiesto con tamaño y SHA-256](videos/manifest.json)
 
