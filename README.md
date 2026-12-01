@@ -11,7 +11,7 @@ VêÂ­deos educativos independentes do Nei sobre os fenêÂ´menos solares 
 ## Assistir e baixar
 
 - [PêÂ¡gina com os vêÂ­deos e as explicaêÂ§êÂµes](https://linnoff88-dev.github.io/arckhe-/guia/)
-- [MP4 Full HD, legendas SRT e capas](https://github.com/linnoff88-dev/tempestades-solares/releases/tag/videos-v1.1.0)
+- [MP4 Full HD, legendas SRT e capas](https://github.com/linnoff88-dev/arckhe-tempestades-solares/releases/tag/videos-v1.1.0)
 - [Manifesto com tamanho e SHA-256](videos/manifest.json)
 
 Os vêÂ­deos sêÂ£o em portuguêÂªs: impacto (1 min 42 s), leitura da NOAA (2 min 07 s) e histêÂ³ria/proteêÂ§êÂ£o (8 min 11 s). Os dois primeiros têÂªm formatos 16:9 e 9:16; o longo tem 16:9. Cada vêÂ­deo funciona sozinho.
