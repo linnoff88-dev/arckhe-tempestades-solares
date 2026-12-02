@@ -7,7 +7,7 @@ from unicodedata import normalize
 REF = Path('/home/nmaldaner/projetos/output/solar-refeito-20261117')
 SERIE_MEDIA = Path('/home/nmaldaner/projetos/output/solar-noaa-serie/media')
 VIDEOS = json.loads(Path('/home/nmaldaner/projetos/arckhe-tempestades-solares/conteudo/videos.json').read_text())
-LOGO = '/home/nmaldaner/projetos/output/solar-refeito-20261117/imagens/recortes/logo-ARCKHÉ-club-169.png'
+LOGO = '/home/nmaldaner/projetos/output/solar-refeito-20261117/imagens/recortes/logo-ARCKHÉ AI-169.png'
 ILUS = 'ILUSTRAÇêO · SEM ESCALA'
 
 
