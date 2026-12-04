@@ -2,7 +2,7 @@
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![Tormentas solares](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-tempestades-solares/guia/es/)
+[![Tormentas solares](https://linnoff88-dev.github.io/arckhe-tempestades-solares/guia/)](https://linnoff88-dev.github.io/arckhe-tempestades-solares/guia/es/)
 
 ## Qué es
 
