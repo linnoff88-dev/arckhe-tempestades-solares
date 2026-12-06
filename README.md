@@ -26,7 +26,7 @@ Os vídeos são em português: impacto (1 min 42 s), leitura da NOAA (2 min 07 s
 
 ## Fontes e reutilização
 
-NOAA/SWPC, National Weather Service, USGS, NASA e SpaceWeatherLive. Os créditos completos estão em [FONTES-E-CREDITOS.txt](conteudo/FONTES-E-CREDITOS.txt). As mídias de terceiros mantêm suas próprias condições de uso. Não há autorização genérica implícita sobre todas as imagens. Conteúdo educativo gratuito: https://linnoff88-dev.github.io/arckhe-tempestades-solares.
+NOAA/SWPC, National Weather Service, USGS, NASA e SpaceWeatherLive. Os créditos completos estão em [FONTES-E-CREDITOS.txt](conteudo/FONTES-E-CREDITOS.txt). As mídias de terceiros mantêm suas próprias condições de uso. Não há autorização genérica implícita sobre todas as imagens. Conteúdo educativo gratuito: https://linnoff88-dev.github.io/arckhe-tempestades-solares/
 
 ## O processo, do início ao fim
 
